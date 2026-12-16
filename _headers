@@ -1,0 +1,14 @@
+# GitHub Pages bu dosyayı yok sayar (orada CSP sayfa içi <meta> ile gelir).
+# Cloudflare Pages / Netlify gibi başlık destekleyen bir barındırıcıya geçilirse aşağıdaki başlıklar uygulanır.
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'none'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'; upgrade-insecure-requests
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
+
+/app-ads.txt
+  Content-Type: text/plain; charset=utf-8

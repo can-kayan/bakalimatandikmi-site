@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="tr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'none'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b1220">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Bakalım Atandık mı?">
+<link rel="canonical" href="https://bakalimatandikmi.com.tr/">
+<meta property="og:url" content="https://bakalimatandikmi.com.tr/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/img/logo-192.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script type="module" src="assets/main.js"></script>
+
+<title>Bakalım Atandık mı? | Kamu Kurumları Sonuç Duyurusu Radarı</title>
+<meta name="description" content="Takip ettiğin bakanlık, üniversite ve belediyelerin sonuç, mülakat ve evrak teslim duyurularını resmî sitelerinden tarar, yayımlandığı an bildirir. Hesap yok, kişisel veri yok.">
+<meta property="og:title" content="Bakalım Atandık mı? | Sonuç duyurusu radarı">
+<meta property="og:description" content="Kamu kurumlarının sonuç duyurularını resmî kaynaklarından takip eden bağımsız bildirim uygulaması.">
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="site-header" id="ust">
+  <nav class="nav wrap" aria-label="Ana menü">
+    <a class="brand" href="#ust" aria-label="Bakalım Atandık mı? ana sayfa">
+      <span class="brand-mark"><img src="assets/img/logo-96.webp" width="28" height="28" alt=""></span>
+      <span>Bakalım Atandık mı?</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menüyü aç/kapat"><span></span></button>
+    <ul class="nav-links" id="menu">
+      <li><a href="#ozellikler">Özellikler</a></li>
+      <li><a href="#nasil-calisir">Nasıl Çalışır</a></li>
+      <li><a href="#pro">Pro</a></li>
+      <li><a href="#sss">SSS</a></li>
+      <li><a href="gizlilik.html">Gizlilik</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm nav-cta" href="#indir">Uygulamayı İndir</a>
+  </nav>
+</header>
+
+<main id="icerik">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow reveal"><span class="pulse-dot" aria-hidden="true"></span>Kamu kurumları sonuç duyurusu radarı</span>
+      <h1 class="reveal" data-d="1">Sonuç açıklandığı&nbsp;an<br><span class="grad">cebinde.</span></h1>
+      <p class="hero-lead reveal" data-d="2">Takip ettiğin bakanlık, üniversite ve belediyelerin nihai sonuç, mülakat, ek yerleştirme ve evrak teslim duyurularını resmî internet sitelerinden tarar; yayımlandığı an bildirir. Her duyuruda resmî kaynak bağlantısı seni bekler.</p>
+      <div class="hero-actions reveal" data-d="3">
+        <a class="btn btn-primary" href="#indir">Uygulamayı İndir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#nasil-calisir">Nasıl çalışır?</a>
+      </div>
+      <ul class="trust reveal" data-d="4">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Hesap ve giriş yok</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Kişisel veri istenmez</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Her duyuruda resmî kaynak</li>
+      </ul>
+    </div>
+    <div class="hero-visual" id="radar" aria-hidden="true">
+      <div class="radar-fallback"><div class="rings"></div><div class="sweep"></div><i class="blip b1"></i><i class="blip b2"></i><i class="blip b3"></i><i class="blip b4"></i><i class="blip b5"></i></div>
+      <canvas class="radar-canvas"></canvas>
+      <div class="toasts" id="toasts"></div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-label="Takip edilen duyuru aşamaları">
+    <div class="marquee-track">
+      <span class="chip c-success"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="6"/><path d="m9 14.5-1.5 6.5L12 18.5l4.5 2.5-1.5-6.5"/><path d="m9.5 9 1.7 1.7L14.5 7.5"/></svg>Nihai Sonuç</span>
+      <span class="chip c-warning"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>Mülakat Tarihi</span>
+      <span class="chip c-info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="4.5" width="14" height="17" rx="2"/><path d="M9 4.5V3h6v1.5M9 11h6M9 15h4"/></svg>Ön Değerlendirme</span>
+      <span class="chip c-error"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>Ek Yerleştirme</span>
+      <span class="chip c-document"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Evrak Teslim</span>
+      <span class="chip c-reserve"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.3a6.5 6.5 0 0 1 3.5 5.7"/></svg>Yedek Çağrı</span>
+      <span class="chip c-info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg>Bakanlıklar</span>
+      <span class="chip c-info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg>Üniversiteler</span>
+      <span class="chip c-info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg>Belediyeler</span>
+      <span class="chip c-info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg>KİT'ler</span>
+      <span class="chip c-success" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="6"/><path d="m9 14.5-1.5 6.5L12 18.5l4.5 2.5-1.5-6.5"/><path d="m9.5 9 1.7 1.7L14.5 7.5"/></svg>Nihai Sonuç</span>
+      <span class="chip c-warning" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>Mülakat Tarihi</span>
+      <span class="chip c-info" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="4.5" width="14" height="17" rx="2"/><path d="M9 4.5V3h6v1.5M9 11h6M9 15h4"/></svg>Ön Değerlendirme</span>
+      <span class="chip c-error" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>Ek Yerleştirme</span>
+      <span class="chip c-document" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Evrak Teslim</span>
+      <span class="chip c-reserve" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.3a6.5 6.5 0 0 1 3.5 5.7"/></svg>Yedek Çağrı</span>
+      <span class="chip c-info" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg>Bakanlıklar</span>
+      <span class="chip c-info" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg>Üniversiteler</span>
+      <span class="chip c-info" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg>Belediyeler</span>
+      <span class="chip c-info" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg>KİT'ler</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="ozellikler">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">// Özellikler</span>
+      <h2>Kurum sitelerini tek tek yenilemeye son.</h2>
+      <p>Radar senin yerine bakar, sen sadece bildirime dokunursun. Dört sekme, tek amaç: atama sürecinde hiçbir duyuruyu kaçırmamak.</p>
+    </div>
+    <div class="bento">
+      <article class="card wide reveal">
+        <span class="icon c-info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 19 5"/><circle cx="12" cy="12" r="1.2"/></svg></span>
+        <h3>Son Açıklananlar</h3>
+        <p>Kurumların yayımladığı son sonuç duyuruları tek akışta. Kategoriye (bakanlık, üniversite, belediye) ve aşamaya göre süz, kurum ya da duyuru adıyla ara.</p>
+      </article>
+      <article class="card wide reveal" data-d="1">
+        <span class="icon c-document"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg></span>
+        <h3>Kurumlar</h3>
+        <p>Takip edilebilen kurumlar kategorilere ayrılmış hâlde. Tek dokunuşla takibe al; o kurumdan yeni duyuru çıktığında bildirim anında cebinde.</p>
+      </article>
+      <article class="card reveal">
+        <span class="icon c-warning"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg></span>
+        <h3>Takibim</h3>
+        <p>Yalnızca takip ettiğin kurumların duyuruları. Pro'da sadece yedek çağrılarını görme filtresi.</p>
+      </article>
+      <article class="card reveal" data-d="1">
+        <span class="tag">PRO</span>
+        <span class="icon c-reserve"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>
+        <h3>Takvimim</h3>
+        <p>Mülakat ve son evrak tarihleri için canlı geri sayım; 3 gün, 1 gün kala ve o sabah hatırlatma.</p>
+      </article>
+      <article class="card reveal" data-d="2">
+        <span class="icon c-success"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 16V11a6 6 0 1 1 12 0v5l1.5 2h-15z"/><path d="M10 21a2 2 0 0 0 4 0"/></svg></span>
+        <h3>Anında bildirim</h3>
+        <p>Yeni sonuç duyurusu yakalandığında bildirim gelir; dokununca doğrudan duyuru detayı açılır.</p>
+      </article>
+      <article class="card reveal">
+        <span class="icon c-info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7z"/><path d="M19 15.5c.2 1.4 1 2.2 2.5 2.5-1.4.3-2.3 1.1-2.5 2.5-.3-1.4-1.1-2.2-2.5-2.5 1.4-.3 2.2-1.1 2.5-2.5z"/></svg></span>
+        <h3>Anlaşılır özet</h3>
+        <p>Uzun duyurular yapay zekâ ile kısa bir özete, kritik tarihe ve aşamaya dönüştürülür. Kesin bilgi için resmî metin her zaman bir dokunuş uzakta.</p>
+      </article>
+      <article class="card reveal" data-d="1">
+        <span class="icon c-document"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 6 1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17M11 6.5h9M11 12.5h9M11 18.5h9"/></svg></span>
+        <h3>Belge kontrol listesi</h3>
+        <p>Evrak teslimi için hazırladığın belgeleri işaretle. Liste yalnızca senin cihazında tutulur.</p>
+      </article>
+      <article class="card reveal" data-d="2">
+        <span class="icon c-success"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></svg></span>
+        <h3>Resmî kaynak bağlantısı</h3>
+        <p>Her duyuruda kurumun kendi sitesindeki orijinal duyuruya giden bağlantı bulunur. Uygulama resmî kaynağın yerine geçmez.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="nasil-calisir">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="kicker">// Nasıl çalışır</span>
+      <h2>Üç adımda kurulur, sonrası otomatik.</h2>
+    </div>
+    <ol class="steps reveal">
+      <li class="step"><span class="step-num">01</span><h3>Kurumunu seç</h3><p>Başvurduğun kurumları Kurumlar sekmesinden takibe al. Ücretsiz sürümde 2 kurum, Pro'da sınırsız.</p></li>
+      <li class="step"><span class="step-num">02</span><h3>Radar tarar</h3><p>Sunucumuz kurumların resmî duyuru sayfalarını, sitelerin kurallarına (robots.txt) uyarak ve onları yormadan düzenli aralıklarla kontrol eder.</p></li>
+      <li class="step"><span class="step-num">03</span><h3>Sen haberdar olursun</h3><p>Yeni bir sonuç duyurusu yakalanınca özetiyle birlikte bildirim gelir. Ayrıntılar ve resmî bağlantı tek dokunuşta.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap showcase">
+    <div class="reveal">
+      <span class="kicker">// Uygulama</span>
+      <h2>Sade, hızlı ve gece moduna hazır.</h2>
+      <p class="hero-lead">Uygulamadaki her ekran aynı ilkeyle tasarlandı: önce kritik bilgi, sonra ayrıntı. Aşama renkleri sayesinde duyurunun ne olduğunu okumadan anlarsın.</p>
+      <ul class="points">
+        <li><span class="icon c-success"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="6"/><path d="m9 14.5-1.5 6.5L12 18.5l4.5 2.5-1.5-6.5"/><path d="m9.5 9 1.7 1.7L14.5 7.5"/></svg></span><div><b>Aşama rozetleri</b><span>Nihai sonuç, mülakat, ek yerleştirme, evrak teslim ve yedek çağrı ayrı renklerde.</span></div></li>
+        <li><span class="icon c-warning"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 2.5 4.5 13.5H12l-1 8 8.5-11H12z"/></svg></span><div><b>Kritik tarih öne çıkar</b><span>Duyurudaki mülakat veya son evrak tarihi en üstte, tek bakışta.</span></div></li>
+        <li><span class="icon c-info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.4 8.3 8 9 4.6-.7 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><b>Bağımsızlık her ekranda</b><span>Uygulama resmî kurum gibi görünmez; bağımsızlık ibaresi her listede ve detayda yer alır.</span></div></li>
+      </ul>
+    </div>
+    <div class="phone-stage reveal" data-d="1">
+      <div class="phone" id="phone">
+        <div class="screen" aria-label="Uygulamanın örnek ekran görünümü" role="img">
+          <span class="screen-notch"></span>
+          <div class="screen-top"><b>Son Açıklananlar</b></div>
+          <div class="screen-search">Kurum veya duyuru ara</div>
+          <div class="screen-chips"><span>Tümü</span><span>Bakanlık</span><span>Üniversite</span><span>Belediye</span></div>
+          <div class="screen-list">
+            <div class="mini-card is-new"><div class="row">Örnek Bakanlık<i>Bakanlık</i></div><span class="chip c-success"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="6"/><path d="m9 14.5-1.5 6.5L12 18.5l4.5 2.5-1.5-6.5"/><path d="m9.5 9 1.7 1.7L14.5 7.5"/></svg>Nihai Sonuç</span><b>Sözleşmeli personel alımı nihai sonuç duyurusu</b><small>az önce</small></div>
+            <div class="mini-card"><div class="row">Örnek Üniversitesi<i>Üniversite</i></div><span class="chip c-warning"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>Mülakat Tarihi</span><b>Sözlü sınav tarih ve yerlerine ilişkin duyuru</b><small>2 saat önce</small></div>
+            <div class="mini-card"><div class="row">Örnek Belediyesi<i>Belediye</i></div><span class="chip c-document"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Evrak Teslim</span><b>Atamaya hak kazanan adayların evrak teslimi</b><small>dün</small></div>
+          </div>
+          <span class="sample">Örnek görünüm</span>
+          <div class="screen-tabs">
+            <span class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 19 5"/><circle cx="12" cy="12" r="1.2"/></svg>Açıklananlar</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>Kurumlar</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg>Takibim</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Takvimim</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="gizlilik-ozet">
+  <div class="wrap">
+    <div class="privacy-band reveal">
+      <div>
+        <span class="kicker">// Gizlilik</span>
+        <h2>Seni tanımıyoruz.<br>Tanımamız da gerekmiyor.</h2>
+        <p>Uygulamada hesap ya da giriş yoktur. İlk açılışta cihazında rastgele, anonim bir kimlik üretilir ve yalnızca takip ettiğin kurumları bildirimlerle eşleştirmek için kullanılır. Ödemeler tamamen App Store / Google Play üzerinden yapılır; kart bilgin bize hiç ulaşmaz.</p>
+        <p><a href="gizlilik.html">Gizlilik Politikası'nın tamamını oku →</a></p>
+      </div>
+      <ul class="no-list">
+        <li class="x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M17 9l4 4M21 9l-4 4"/></svg>Ad, soyad yok</li>
+        <li class="x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M17 9l4 4M21 9l-4 4"/></svg>T.C. kimlik no yok</li>
+        <li class="x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M17 9l4 4M21 9l-4 4"/></svg>Telefon, e-posta yok</li>
+        <li class="x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M17 9l4 4M21 9l-4 4"/></svg>Konum yok</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3"/></svg>Anonim cihaz kimliği</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>Kişiselleştirilmemiş reklam</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="pro">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="kicker">// Planlar</span>
+      <h2>Ücretsiz başla, ihtiyacın olunca Pro'ya geç.</h2>
+    </div>
+    <div class="plans">
+      <div class="plan reveal">
+        <h3>Ücretsiz</h3>
+        <p>Atama sürecini takip etmeye başlamak için.</p>
+        <ul class="ticks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>2 kuruma kadar takip</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Yeni duyuru bildirimleri</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Son Açıklananlar akışı ve arama</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Duyuru özeti ve resmî kaynak bağlantısı</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Yalnızca banner ve doğal reklam; tam ekran reklam asla</li>
+        </ul>
+      </div>
+      <div class="plan pro reveal" data-d="1">
+        <h3>Pro</h3>
+        <p>Birden fazla kuruma başvuranlar ve hiçbir tarihi kaçırmak istemeyenler için.</p>
+        <ul class="ticks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Sınırsız kurum takibi</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Reklamsız kullanım</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Takvimim: canlı geri sayım ve hatırlatmalar</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Yedek Çağrı Radarı filtresi</li>
+        </ul>
+        <div class="price-grid">
+          <div class="price"><small>Aylık</small><strong>30 TL</strong><span>her ay</span></div>
+          <div class="price popular"><small>3 Aylık</small><strong>80 TL</strong><span>aylık ~26,7 TL</span></div>
+          <div class="price"><small>Yıllık</small><strong>300 TL</strong><span>aylık ~25 TL</span></div>
+          <div class="price"><small>Ömür Boyu</small><strong>500 TL</strong><span>tek seferlik</span></div>
+        </div>
+        <div class="fine">
+          Liste fiyatlarıdır; geçerli fiyat, satın alma ekranında mağazanın gösterdiği yerel fiyattır.
+          <ul><li>Ödeme, satın alma onayıyla App Store / Google Play hesabınızdan alınır.</li><li>Aylık, 3 aylık ve yıllık abonelikler, dönem bitiminden en az 24 saat önce iptal edilmezse aynı süre ve fiyatla otomatik yenilenir.</li><li>Aboneliğinizi mağaza hesap ayarlarınızdan istediğiniz zaman yönetebilir veya iptal edebilirsiniz; iptal, içinde bulunulan dönemin sonunda geçerli olur.</li><li>Ömür Boyu plan tek seferlik ödemedir, yenilenmez.</li><li>Gösterilen fiyatlar mağazanızın yerel fiyatıdır; vergiler dahildir.</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="sss">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="kicker">// SSS</span>
+      <h2>Sık sorulan sorular</h2>
+    </div>
+    <div class="faq reveal">
+      <details><summary>Bu bir devlet uygulaması mı?</summary><div>Hayır. Resmî kurumlarla bağı olmayan bağımsız bilgilendirme ve takip uygulamasıdır. Hiçbir kamu kurumunu temsil etmez, kurumlar adına işlem yapmaz ve resmî bildirim yerine geçmez. Her duyuruda kurumun resmî internet sitesindeki orijinal duyuruya bağlantı verilir.</div></details>
+      <details><summary>Bilgiler ne kadar güvenilir?</summary><div>Bilgiler kurumların resmî internet sitelerindeki duyurulardan otomatik olarak derlenir ve yapay zekâ ile özetlenir. Özet hatalı veya eksik olabilir; kesin bilgi için her zaman resmî duyuruyu kontrol edin.</div></details>
+      <details><summary>Hangi kurumları takip edebilirim?</summary><div>Bakanlıklar, üniversiteler, belediyeler, KİT'ler ve merkezî kurumlar. Liste uygulamadaki Kurumlar sekmesinde yer alır; yalnızca sitesi düzenli ve kurallara uygun şekilde taranabilen kurumlar takibe açılır.</div></details>
+      <details><summary>Neden ad, telefon veya e-posta istemiyorsunuz?</summary><div>Çünkü gerek yok. Bildirimler, cihazında üretilen anonim bir kimlikle eşleştirilir. Bu yüzden hesap açmana, giriş yapmana veya kişisel bilgi paylaşmana gerek kalmaz.</div></details>
+      <details><summary>Telefonumu değiştirirsem Pro üyeliğim ne olur?</summary><div>Pro, satın almanın yapıldığı App Store / Google Play hesabına bağlıdır. Yeni cihazda uygulamayı açıp “Satın Alımları Geri Yükle” ile Pro'yu yeniden etkinleştirebilirsin.</div></details>
+      <details><summary>Aboneliğimi nasıl iptal ederim?</summary><div>Aboneliğini App Store veya Google Play hesap ayarlarından istediğin zaman yönetebilir ya da iptal edebilirsin. İptal, içinde bulunulan dönemin sonunda geçerli olur.</div></details>
+      <details><summary>Bildirim gelmezse ne yapmalıyım?</summary><div>Cihaz ayarlarında uygulamanın bildirim izninin açık olduğundan emin ol. Bildirimler en iyi çaba esasıyla gönderilir; kurum sitesine erişilememesi gibi nedenlerle gecikebilir. Önemli tarihleri resmî kaynaktan ayrıca takip etmeni öneririz.</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="indir">
+  <div class="wrap">
+    <div class="cta reveal">
+      <div class="cta-icon"><img src="assets/img/logo-192.png" width="66" height="66" alt="Bakalım Atandık mı? simgesi"></div>
+      <h2>Radarı cebine al.</h2>
+      <p>Bakalım Atandık mı? çok yakında Google Play ve App Store'da. Ücretsiz indir, 2 kurumu hemen takibe al.</p>
+      <div class="stores"><span class="store is-soon" aria-label="Google Play: yakında"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3.8v16.4a.8.8 0 0 0 1.2.7l13.4-8.2a.8.8 0 0 0 0-1.4L7.2 3.1a.8.8 0 0 0-1.2.7z"/></svg><span><small>Android için</small><strong>Google Play</strong></span><em class="soon">Yakında</em></span><span class="store is-soon" aria-label="App Store: yakında"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M11 18.5h2"/></svg><span><small>iPhone için</small><strong>App Store</strong></span><em class="soon">Yakında</em></span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer" role="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3.5 2.5 20h19z"/><path d="M12 10v4.5M12 17.5h.01"/></svg><span><b>Resmî kurumlarla bağı olmayan bağımsız bilgilendirme ve takip uygulamasıdır.</b> Bu uygulama herhangi bir devlet kurumuyla bağlantılı değildir; resmî kaynaklardaki duyuruları derleyen bağımsız bir takip platformudur. Hiçbir kamu kurumunu temsil etmez; her duyuruda kurumun resmî kaynak bağlantısı verilir ve esas alınması gereken her zaman resmî duyurudur.</span></p>
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#ust"><span class="brand-mark"><img src="assets/img/logo-96.webp" width="28" height="28" alt=""></span><span>Bakalım Atandık mı?</span></a>
+        <p class="footer-note">Kamu kurumları sonuç duyurusu radarı. © 2026</p>
+      </div>
+      <div>
+        <ul class="footer-links">
+          <li><a href="gizlilik.html">Gizlilik Politikası</a></li>
+          <li><a href="kullanim-kosullari.html">Kullanım Koşulları</a></li>
+          <li><a href="#sss">SSS</a></li>
+        </ul>
+        <p class="footer-note">Destek: e-posta adresi yakında burada yayımlanacak.</p>
+        <p class="footer-note">Bu site çerez, analiz aracı veya form kullanmaz; ziyaretçiden hiçbir veri toplamaz.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
