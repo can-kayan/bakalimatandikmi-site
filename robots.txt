@@ -1,2 +1,5 @@
+# Tüm arama motorları ve yapay zekâ destekli arama hizmetleri sitenin tamamını okuyabilir.
 User-agent: *
 Allow: /
+
+Sitemap: https://bakalimatandikmi.com.tr/sitemap.xml

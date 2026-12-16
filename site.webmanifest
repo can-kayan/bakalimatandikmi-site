@@ -1,0 +1,28 @@
+{
+  "name": "Bakalım Atandık mı?",
+  "short_name": "Atandık mı?",
+  "lang": "tr",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "description": "Kamu personel alımı sonuç, mülakat ve evrak teslim duyurusu takibi.",
+  "icons": [
+    {
+      "src": "assets/img/logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/img/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/img/logo-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
