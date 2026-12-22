@@ -105,8 +105,8 @@
         <tbody>
           <tr><td><b>Anonim cihaz kimliği</b> (rastgele UUID)</td><td>Cihazın güvenli deposu ve sunucu</td><td>Uygulama ilk açıldığında</td></tr>
           <tr><td><b>Takip ettiğiniz kurumlar</b></td><td>Sunucu</td><td>Bir kurumu takibe aldığınızda</td></tr>
-          <tr><td><b>Eski sürüm takvim kayıtları ve hatırlatma durumları</b> (Pro)</td><td>Sunucu</td><td>Yalnızca 1.0.0 öncesi sürümde bir tarihi takviminize eklediyseniz</td></tr>
-          <tr><td><b>Takibim kayıtları</b>: kaydettiğiniz ilan ve duyurular, kişisel durumunuz, notlarınız, son gün hatırlatmaları</td><td>Yalnızca cihazınız</td><td>1.0.0 ve sonrasında bir ilanı veya duyuruyu kaydettiğinizde</td></tr>
+          <tr><td><b>Eski sürüm takvim kayıtları ve hatırlatma durumları</b> (Pro)</td><td>Sunucu</td><td>Yalnızca Takvimim sekmesi bulunan eski sürümlerde bir tarihi takviminize eklediyseniz</td></tr>
+          <tr><td><b>Takibim kayıtları</b>: kaydettiğiniz ilan ve duyurular, kişisel durumunuz, notlarınız, son gün hatırlatmaları</td><td>Yalnızca cihazınız</td><td>Takibim ekranında kayıt tutan yeni sürümde bir ilanı veya duyuruyu kaydettiğinizde</td></tr>
           <tr><td><b>Bildirim anahtarı</b> (Expo push token)</td><td>Sunucu</td><td>Yalnızca bildirim izni verirseniz</td></tr>
           <tr><td><b>Satın alma kaydı</b>: mağaza, plan, durum, bitiş tarihi, otomatik yenileme bilgisi; Google Play için satın alma belirtecinin geri döndürülemez özeti, App Store için işlem numarası</td><td>Sunucu</td><td>Yalnızca Pro satın alırsanız</td></tr>
           <tr><td><b>IP adresi ve teknik istek bilgileri</b></td><td>Sunucu belleği ve boyutla sınırlı teknik günlükler</td><td>Her istekte</td></tr>
@@ -164,7 +164,7 @@
         <thead><tr><th>Veri</th><th>Saklama süresi</th></tr></thead>
         <tbody>
           <tr><td>Takipler</td><td>Siz kaldırana veya sunucu kaydınızın silinmesini isteyene kadar</td></tr>
-          <tr><td>Eski sürüm takvim kayıtları</td><td>Siz eski sürümden kaldırana, ilgili duyuru silinene veya sunucu kaydınızın silinmesini isteyene kadar. 1.0.0 ve sonrası sunucuda yeni takvim kaydı oluşturmaz.</td></tr>
+          <tr><td>Eski sürüm takvim kayıtları</td><td>Siz eski sürümden kaldırana, ilgili duyuru silinene veya sunucu kaydınızın silinmesini isteyene kadar. Takibim ekranında kayıt tutan yeni sürüm, sunucuda takvim kaydı oluşturmaz.</td></tr>
           <tr><td>Takibim kayıtları, notlar, son gün hatırlatmaları</td><td>Yalnızca cihazınızda; siz silene veya uygulamayı kaldırana kadar</td></tr>
           <tr><td>Bildirim anahtarı</td><td>Bildirim iznini kapatana kadar; geçersizleşen anahtarlar otomatik silinir</td></tr>
           <tr><td>Satın alma kaydı</td><td>Pro hakkınız sürdüğü sürece ve sonrasında, olası itiraz ve iadelerin çözümü ile yasal yükümlülükler için gereken süre boyunca</td></tr>
@@ -179,7 +179,7 @@
     <ul class="plain">
       <li>Uygulamada hesap olmadığından silinecek bir hesap da yoktur.</li>
       <li>Takip ettiğiniz kurumları uygulama içinden istediğiniz an kaldırabilirsiniz; bu kayıtlar sunucudan da silinir. Takibim ekranındaki kayıtlarınız yalnızca cihazınızdadır ve kaldırdığınızda oradan silinir.</li>
-      <li>1.0.0 öncesi sürümde takvime eklediğiniz tarihler sunucuda kalmış olabilir; yeni sürümde görünmezler. Silinmesini aşağıdaki yolla isteyebilirsiniz.</li>
+      <li>Takvimim sekmesi bulunan eski sürümlerde takvime eklediğiniz tarihler sunucuda kalmış olabilir; yeni sürümde görünmezler. Silinmesini aşağıdaki yolla isteyebilirsiniz.</li>
       <li>Bildirim iznini kapattığınızda bildirim anahtarı sunucudan silinir.</li>
       <li>Sunucudaki tüm kaydınızın (cihaz kimliği, takipler, varsa eski sürüm takvim kayıtları, bildirim anahtarı, satın alma kaydı) silinmesini istemek için uygulamanın <b>Profil</b> ekranındaki (eski sürümde Ayarlar) anonim cihaz kodunu <a href="mailto:bakalimatandikmi@gmail.com">bakalimatandikmi@gmail.com</a> adresine "Veri silme talebi" konusuyla gönderin. Talebiniz en geç 30 gün içinde ücretsiz olarak yerine getirilir; silinen veri yedeklerden en geç 14 gün içinde kendiliğinden çıkar.</li>
       <li>Uygulamayı kaldırdığınızda anonim kimlik cihazınızdan silinir; sunucuda kalan kayıt bir daha hiçbir kişiyle ilişkilendirilemez.</li>
