@@ -6,7 +6,7 @@
   "display": "browser",
   "background_color": "#0b1220",
   "theme_color": "#0b1220",
-  "description": "Kamu personel alımı sonuç, mülakat ve evrak teslim duyurusu takibi.",
+  "description": "Kamu personel alımı başvuru ilanı ve sonuç duyurusu takibi.",
   "icons": [
     {
       "src": "assets/img/logo-192.png",

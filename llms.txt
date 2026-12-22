@@ -1,18 +1,20 @@
 # Bakalım Atandık mı?
 
-> Bakalım Atandık mı?, Türkiye'de kamu personel alımlarına ilişkin nihai sonuç, mülakat, ön değerlendirme, ek yerleştirme, yedek aday çağrısı ve evrak teslim duyurularını takip etmeyi kolaylaştıran bağımsız bir mobil bildirim uygulamasıdır (Android ve iOS). Resmî kurumlarla bağı olmayan bağımsız bilgilendirme ve takip uygulamasıdır; hiçbir kamu kurumunu temsil etmez.
+> Bakalım Atandık mı?, Türkiye'de kamu personel alımı başvuru ilanlarını ve nihai sonuç, mülakat, ön değerlendirme, ek yerleştirme, yedek aday çağrısı ve evrak teslim duyurularını takip etmeyi kolaylaştıran bağımsız bir mobil uygulamadır (Android ve iOS). Resmî kurumlarla bağı olmayan bağımsız bilgilendirme ve takip uygulamasıdır; hiçbir kamu kurumunu temsil etmez.
 
 Temel bilgiler:
 
-- Kullanıcı başvurduğu kurumları (bakanlıklar, üniversiteler, belediyeler, KİT'ler, ÖSYM dahil merkezî kurumlar) takibe alır; bu kurumlar yeni bir sonuç duyurusu yayımladığında bildirim alır.
+- Kullanıcı başvurduğu kurumları (bakanlıklar, üniversiteler, belediyeler, KİT'ler, ÖSYM dahil merkezî kurumlar) takibe alır; bu kurumlar yeni bir sonuç duyurusu yayımladığında bildirim alır. Yeni başvuru ilanları her sabah yayımlanır ve takip edilen kurumlar için tek bildirimde toplanır. Uygulama başvuru almaz; başvuru ilandaki resmî kanaldan yapılır.
 - Her duyuru kısa bir özet, aşama rozeti, varsa kritik tarih (mülakat veya son evrak teslim tarihi) ve kurumun resmî duyurusuna giden bağlantıyla gösterilir. Kesin bilgi için her zaman kurumun resmî duyurusu esas alınır.
+- Açık başvuru ilanları son gününe göre listelenir; il, öğrenim düzeyi ve kurum türüne göre süzülür. Kullanıcının kaydettiği ilanlar, durumu ve notları yalnızca kendi telefonunda saklanır; dosyaya yedeklenip başka telefonda geri yüklenebilir.
+- Süresi dolan ilan ve duyurular arşivde bir ay daha görünür, sonra silinir.
 - Uygulama kişisel sonuç göstermez; kurumların herkese açık yayımladığı duyuruları haber verir.
 - Hesap veya giriş yoktur; ad, soyad, T.C. kimlik no, telefon veya e-posta istenmez. Takip, cihazda üretilen anonim bir kimlikle yapılır.
-- Ücretsiz sürüm: en fazla 2 kurum takibi, yeni duyuru bildirimleri, yalnızca banner ve doğal reklam (tam ekran reklam yok).
-- Pro: sınırsız kurum takibi, reklamsız kullanım, mülakat ve evrak tarihleri için geri sayım ve hatırlatmalar, yedek çağrı filtresi. Liste fiyatları: aylık 30 TL, 3 aylık 80 TL, yıllık 300 TL, ömür boyu 500 TL. Ödemeler yalnızca App Store veya Google Play üzerinden yapılır.
+- Ücretsiz sürüm: en fazla 2 kurum takibi, bütün başvuru ilanları ve sonuç duyuruları, bildirimler, kayıt, not ve geri sayım, yalnızca banner ve doğal reklam (tam ekran reklam yok).
+- Pro: sınırsız kurum takibi, reklamsız kullanım, son başvuru, mülakat ve evrak tarihleri için hatırlatmalar, yedek çağrı filtresi. Liste fiyatları: aylık 30 TL, 3 aylık 80 TL, yıllık 300 TL, ömür boyu 500 TL. Ödemeler yalnızca App Store veya Google Play üzerinden yapılır.
 
 ## Sayfalar
 
-- [Ana sayfa](https://bakalimatandikmi.com.tr/): Özellikler, takip edilen duyuru türleri, nasıl çalıştığı, planlar ve sık sorulan sorular
+- [Ana sayfa](https://bakalimatandikmi.com.tr/): Özellikler, örnek ekranlar, takip edilen duyuru türleri, nasıl çalıştığı, planlar ve sık sorulan sorular
 - [Gizlilik Politikası](https://bakalimatandikmi.com.tr/gizlilik): Hangi verilerin kullanıldığı ve silinmesi
 - [Kullanım Koşulları](https://bakalimatandikmi.com.tr/kullanim-kosullari): Kullanım ve abonelik şartları
