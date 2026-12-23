@@ -6,12 +6,15 @@ Temel bilgiler:
 
 - Kullanıcı başvurduğu kurumları (bakanlıklar, üniversiteler, belediyeler, KİT'ler, ÖSYM dahil merkezî kurumlar) takibe alır; bu kurumlar yeni bir sonuç duyurusu yayımladığında bildirim alır. Yeni başvuru ilanları her sabah yayımlanır ve takip edilen kurumlar için tek bildirimde toplanır. Uygulama başvuru almaz; başvuru ilandaki resmî kanaldan yapılır.
 - Her duyuru kısa bir özet, aşama rozeti, varsa kritik tarih (mülakat veya son evrak teslim tarihi) ve kurumun resmî duyurusuna giden bağlantıyla gösterilir. Kesin bilgi için her zaman kurumun resmî duyurusu esas alınır.
-- Açık başvuru ilanları son gününe göre listelenir; il, öğrenim düzeyi ve kurum türüne göre süzülür. Kullanıcının kaydettiği ilanlar, durumu ve notları yalnızca kendi telefonunda saklanır; dosyaya yedeklenip başka telefonda geri yüklenebilir.
+- Açık başvuru ilanları son gününe göre listelenir; puan türü, puan, şehir, öğrenim düzeyi, kurum türü ve başvuru tarihine göre süzülür; filtreler ücretsizdir. Kullanıcının kaydettiği ilanlar, durumu ve notları yalnızca kendi telefonunda saklanır; dosyaya yedeklenip başka telefonda geri yüklenebilir.
+- Bana Uygun: kullanıcının isteğe bağlı girdiği puan türü, puan, öğrenim düzeyi ve şehre uyan açık ilanlar listelenir. Karşılaştırma telefonda yapılır, bilgiler gönderilmez. Atanma garantisi vermez.
+- Kayıtlı arama: seçilen filtreye uyan yeni ilanlar sabah yayımlanınca bildirilir.
+- Takibime eklenen ilanın tarihi değişirse veya ilan iptal edilirse haber verilir; başvurulan ilanın sonucu olabilecek duyurular önerilir, eşleşmeyi kullanıcı onaylar.
 - Süresi dolan ilan ve duyurular arşivde bir ay daha görünür, sonra silinir.
 - Uygulama kişisel sonuç göstermez; kurumların herkese açık yayımladığı duyuruları haber verir.
 - Hesap veya giriş yoktur; ad, soyad, T.C. kimlik no, telefon veya e-posta istenmez. Takip, cihazda üretilen anonim bir kimlikle yapılır.
-- Ücretsiz sürüm: en fazla 2 kurum takibi, bütün başvuru ilanları ve sonuç duyuruları, bildirimler, kayıt, not ve geri sayım, yalnızca banner ve doğal reklam (tam ekran reklam yok).
-- Pro: sınırsız kurum takibi, reklamsız kullanım, son başvuru, mülakat ve evrak tarihleri için hatırlatmalar, yedek çağrı filtresi. Liste fiyatları: aylık 30 TL, 3 aylık 80 TL, yıllık 300 TL, ömür boyu 500 TL. Ödemeler yalnızca App Store veya Google Play üzerinden yapılır.
+- Ücretsiz sürüm: en fazla 2 kurum takibi, 1 kayıtlı arama, bütün başvuru ilanları ve sonuç duyuruları, bildirimler, kayıt, not ve geri sayım, yalnızca banner ve doğal reklam (tam ekran reklam yok).
+- Pro: sınırsız kurum takibi, sınırsız kayıtlı arama, ana ekran widget'ı, reklamsız kullanım, son başvuru, mülakat ve evrak tarihleri için hatırlatmalar, yedek çağrı filtresi. Liste fiyatları: aylık 30 TL, 3 aylık 80 TL, yıllık 300 TL, ömür boyu 500 TL. Ödemeler yalnızca App Store veya Google Play üzerinden yapılır. Pro bitince ücretsiz sınırın üstündeki kurum takipleri ve kayıtlı aramalar 60 gün korunur.
 
 ## Sayfalar
 
