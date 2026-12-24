@@ -19,5 +19,10 @@ Temel bilgiler:
 ## Sayfalar
 
 - [Ana sayfa](https://bakalimatandikmi.com.tr/): Özellikler, örnek ekranlar, takip edilen duyuru türleri, nasıl çalıştığı, planlar ve sık sorulan sorular
+- [Açık kamu personeli alımı ilanları](https://bakalimatandikmi.com.tr/ilanlar): Başvurusu süren ilanların kısa bilgisi, son günü ve resmî bağlantısı
+- [KPSS 2026/2 tercih sonuçları](https://bakalimatandikmi.com.tr/kpss-tercih-sonuclari): Sonuç nereden öğrenilir, yerleşenler ne yapar
+- [KPSS P3, P93 ve P94](https://bakalimatandikmi.com.tr/kpss-puan-turleri): Öğrenim düzeyine göre puan türleri
+- [4/B sözleşmeli personel alımı](https://bakalimatandikmi.com.tr/sozlesmeli-personel-4b): Alım yöntemleri ve bir yıl kuralı
+- [İlandan atamaya süreç](https://bakalimatandikmi.com.tr/memur-alimi-sureci): Duyuru aşamaları ve her aşamada yapılacaklar
 - [Gizlilik Politikası](https://bakalimatandikmi.com.tr/gizlilik): Hangi verilerin kullanıldığı ve silinmesi
 - [Kullanım Koşulları](https://bakalimatandikmi.com.tr/kullanim-kosullari): Kullanım ve abonelik şartları
